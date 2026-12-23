@@ -2,10 +2,10 @@
 
 **분류:** On-The-Rock 실제 원본 C# 파일 · 특정 Git 스냅샷 · 정적 소스 검토 대상
 
-| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 원래 프로젝트 경로 |
+| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 개인 구현 폴더 기준 상대 경로 |
 | --- | --- | --- | --- |
-| [`GameDatabaseManager.cs`](original/GameDatabaseManager.cs) | `35300b906fda` | `9bea82f782be523443d72283281ef9a8e054c937` | `Assets/01.Scripts/hansol/Data/GameDatabaseManager.cs` |
-| [`DataScope.cs`](original/DataScope.cs) | `35300b906fda` | `a60359e05c451e79a77b01689e8cb9d86e87b4a7` | `Assets/01.Scripts/hansol/Data/Scope/DataScope.cs` |
+| [`GameDatabaseManager.cs`](original/GameDatabaseManager.cs) | `35300b906fda` | `9bea82f782be523443d72283281ef9a8e054c937` | `Data/GameDatabaseManager.cs` |
+| [`DataScope.cs`](original/DataScope.cs) | `35300b906fda` | `a60359e05c451e79a77b01689e8cb9d86e87b4a7` | `Data/Scope/DataScope.cs` |
 
 ## 공개 형태 및 재현성
 
@@ -19,3 +19,5 @@
 ## 시점 구분
 
 2026년 9월 초기 On-The-Rock 소스의 `GameDatabaseManager`는 이미 `StaticRoot / Persistent`와 ID별 Scope를 관리합니다. **SchoolEscape의 Static/Runtime/Flags 관리자와 동일한 코드는 아닙니다.** 이 단계를 'On-The-Rock에 존재하는 가장 이른 확인 가능한 데이터 관리자 구현'으로 설명하고, SchoolEscape 원본은 이 저장소에 복제하지 않습니다.
+
+> 개인정보 보호를 위해 공개 출처 표에서는 원래 프로젝트의 개인 이름 폴더를 생략했습니다. 위 경로는 해당 개인 구현 폴더 아래의 상대 경로이며 원본 코드 및 Blob SHA는 그대로입니다.
