@@ -2,9 +2,9 @@
 
 **분류:** On-The-Rock 실제 원본 C# 파일 · 특정 Git 스냅샷 · 정적 소스 검토 대상
 
-| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 원래 프로젝트 경로 |
+| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 개인 구현 폴더 기준 상대 경로 |
 | --- | --- | --- | --- |
-| [`DataScope.cs`](original/DataScope.cs) | `d2b18796fa86` | `ddb76a3774d5debd129f3cbffdad6f8586bc5a0e` | `Assets/01.Scripts/hansol/Data/Scope/DataScope.cs` |
+| [`DataScope.cs`](original/DataScope.cs) | `d2b18796fa86` | `ddb76a3774d5debd129f3cbffdad6f8586bc5a0e` | `Data/Scope/DataScope.cs` |
 
 ## 공개 형태 및 재현성
 
@@ -18,3 +18,5 @@
 ## 역사적 차이
 
 2026년 10월 초 버전은 `ConcurrentDictionary`, `AddressableContainer`, `ObjectPoolContainer`, `NativeMemoryContainer` 등을 **Scope가 직접 가진 설계**입니다. 최신 메인 스레드 전용 등록형 Scope가 아니며 서로 동일한 구현이라고 주장하지 않습니다.
+
+> 개인정보 보호를 위해 공개 출처 표에서는 원래 프로젝트의 개인 이름 폴더를 생략했습니다. 위 경로는 해당 개인 구현 폴더 아래의 상대 경로이며 원본 코드 및 Blob SHA는 그대로입니다.

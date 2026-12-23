@@ -2,16 +2,16 @@
 
 **분류:** On-The-Rock 실제 원본 C# 파일 · 특정 Git 스냅샷 · 정적 소스 검토 대상
 
-| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 원래 프로젝트 경로 |
+| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 개인 구현 디렉터리 기준 상대 경로 |
 | --- | --- | --- | --- |
-| [`CombatPipeline.cs`](original/CombatPipeline.cs) | `edb225cc6233` | `b2d1760f5c7e59fc58c3224ba862f439fa0f87c1` | `Assets/01.Scripts/hansol/Combat/CombatPipeline/CombatPipeline.cs` |
-| [`CombatProcessor.cs`](original/CombatProcessor.cs) | `edb225cc6233` | `921aca48d9ba55da166b959cbb6ec3204257bf4c` | `Assets/01.Scripts/hansol/Combat/CombatPipeline/CombatProcessor.cs` |
-| [`CombatActionQueue.cs`](original/CombatActionQueue.cs) | `edb225cc6233` | `08e417a5c11cc7653fca8e59ce45b42aa0b504db` | `Assets/01.Scripts/hansol/Combat/CombatPipeline/CombatActionQueue.cs` |
-| [`CombatModifier.cs`](original/CombatModifier.cs) | `edb225cc6233` | `bd0f01fa750273c1d014292e07009fb80cc775fe` | `Assets/01.Scripts/hansol/Combat/CombatPipeline/CombatModifier.cs` |
-| [`CombatEffect.cs`](original/CombatEffect.cs) | `edb225cc6233` | `e1b2d30b5f1333c1c9b1a122217558d9ecefa9a1` | `Assets/01.Scripts/hansol/Combat/CombatEffect/CombatEffect.cs` |
-| [`CombatEffectContext.cs`](original/CombatEffectContext.cs) | `edb225cc6233` | `42c0a613d6b366acff903a518a5433c45a8e3b94` | `Assets/01.Scripts/hansol/Combat/CombatEffect/CombatEffectContext.cs` |
-| [`DataPipeline.cs`](original/DataPipeline.cs) | `edb225cc6233` | `7d542803ef695ac4eb0ec0360879a36dc5034988` | `Assets/01.Scripts/hansol/Combat/DataPipeline/DataPipeline.cs` |
-| [`DataModifier.cs`](original/DataModifier.cs) | `edb225cc6233` | `d29b6f22f2e0816a40d969c4b1cad0d7995a9527` | `Assets/01.Scripts/hansol/Combat/DataPipeline/DataModifier.cs` |
+| [`CombatPipeline.cs`](original/CombatPipeline.cs) | `edb225cc6233` | `b2d1760f5c7e59fc58c3224ba862f439fa0f87c1` | `Combat/CombatPipeline/CombatPipeline.cs` |
+| [`CombatProcessor.cs`](original/CombatProcessor.cs) | `edb225cc6233` | `921aca48d9ba55da166b959cbb6ec3204257bf4c` | `Combat/CombatPipeline/CombatProcessor.cs` |
+| [`CombatActionQueue.cs`](original/CombatActionQueue.cs) | `edb225cc6233` | `08e417a5c11cc7653fca8e59ce45b42aa0b504db` | `Combat/CombatPipeline/CombatActionQueue.cs` |
+| [`CombatModifier.cs`](original/CombatModifier.cs) | `edb225cc6233` | `bd0f01fa750273c1d014292e07009fb80cc775fe` | `Combat/CombatPipeline/CombatModifier.cs` |
+| [`CombatEffect.cs`](original/CombatEffect.cs) | `edb225cc6233` | `e1b2d30b5f1333c1c9b1a122217558d9ecefa9a1` | `Combat/CombatEffect/CombatEffect.cs` |
+| [`CombatEffectContext.cs`](original/CombatEffectContext.cs) | `edb225cc6233` | `42c0a613d6b366acff903a518a5433c45a8e3b94` | `Combat/CombatEffect/CombatEffectContext.cs` |
+| [`DataPipeline.cs`](original/DataPipeline.cs) | `edb225cc6233` | `7d542803ef695ac4eb0ec0360879a36dc5034988` | `Combat/DataPipeline/DataPipeline.cs` |
+| [`DataModifier.cs`](original/DataModifier.cs) | `edb225cc6233` | `d29b6f22f2e0816a40d969c4b1cad0d7995a9527` | `Combat/DataPipeline/DataModifier.cs` |
 
 ## 공개 형태 및 재현성
 
@@ -25,3 +25,5 @@
 ## 이 단계에서 확인할 것
 
 실행 큐 등록 → Context 구성 → Source/Target/Global Modifier → Cancel → Apply → Notify 흐름입니다. `CombatPipeline`과 `DataPipeline`을 역할별로 구분하고, 시스템 바깥 GameManager나 다른 팀원의 상태 클래스까지 복제하지 않습니다.
+
+> 개인정보 보호를 위해 공개 출처 표에서 개인 이름 폴더를 생략했습니다. 경로는 개인 구현 디렉터리 기준이며 원본 코드와 SHA는 변경하지 않았습니다.

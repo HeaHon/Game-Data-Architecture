@@ -2,14 +2,14 @@
 
 **분류:** On-The-Rock 실제 원본 C# 파일 · 특정 Git 스냅샷 · 정적 소스 검토 대상
 
-| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 원래 프로젝트 경로 |
+| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 개인 구현 폴더 기준 상대 경로 |
 | --- | --- | --- | --- |
-| [`DataScope.cs`](original/DataScope.cs) | `edb225cc6233` | `5d8dfaa55575905bbc26b4d9d2bb0bffda1ae005` | `Assets/01.Scripts/hansol/Data/Scope/DataScope.cs` |
-| [`IScopeContainer.cs`](original/IScopeContainer.cs) | `edb225cc6233` | `09bb614587241c8a23e25f62408690d16daf114a` | `Assets/01.Scripts/hansol/Data/Scope/IScopeContainer.cs` |
-| [`ManagedObjectPoolContainer.cs`](original/ManagedObjectPoolContainer.cs) | `edb225cc6233` | `7500d264fec34f3784e487b2e9d8bd7fbfc59c39` | `Assets/01.Scripts/hansol/Data/Containers/Pooling/ObjectPool/ManagedObjectPoolContainer.cs` |
-| [`NativeMemoryContainer.cs`](original/NativeMemoryContainer.cs) | `edb225cc6233` | `da1092eef536d99a88d5328156c13c9d0f69244e` | `Assets/01.Scripts/hansol/Data/Containers/Pooling/NativePool/NativeMemoryContainer.cs` |
-| [`AddressableContainer.cs`](original/AddressableContainer.cs) | `edb225cc6233` | `33bcdacd05e9725b65979de750e4ad56a0878fba` | `Assets/01.Scripts/hansol/Data/Containers/Addressable/AddressableContainer.cs` |
-| [`GameStateContainer.cs`](original/GameStateContainer.cs) | `edb225cc6233` | `eb8770b84915f5a5c22d6a814b7f65ac8a7a5fa8` | `Assets/01.Scripts/hansol/Data/Containers/State/GameStateContainer.cs` |
+| [`DataScope.cs`](original/DataScope.cs) | `edb225cc6233` | `5d8dfaa55575905bbc26b4d9d2bb0bffda1ae005` | `Data/Scope/DataScope.cs` |
+| [`IScopeContainer.cs`](original/IScopeContainer.cs) | `edb225cc6233` | `09bb614587241c8a23e25f62408690d16daf114a` | `Data/Scope/IScopeContainer.cs` |
+| [`ManagedObjectPoolContainer.cs`](original/ManagedObjectPoolContainer.cs) | `edb225cc6233` | `7500d264fec34f3784e487b2e9d8bd7fbfc59c39` | `Data/Containers/Pooling/ObjectPool/ManagedObjectPoolContainer.cs` |
+| [`NativeMemoryContainer.cs`](original/NativeMemoryContainer.cs) | `edb225cc6233` | `da1092eef536d99a88d5328156c13c9d0f69244e` | `Data/Containers/Pooling/NativePool/NativeMemoryContainer.cs` |
+| [`AddressableContainer.cs`](original/AddressableContainer.cs) | `edb225cc6233` | `33bcdacd05e9725b65979de750e4ad56a0878fba` | `Data/Containers/Addressable/AddressableContainer.cs` |
+| [`GameStateContainer.cs`](original/GameStateContainer.cs) | `edb225cc6233` | `eb8770b84915f5a5c22d6a814b7f65ac8a7a5fa8` | `Data/Containers/State/GameStateContainer.cs` |
 
 ## 공개 형태 및 재현성
 
@@ -23,3 +23,7 @@
 ## 이 단계에서 확인할 것
 
 `IScopeContainer` 등록/해제, Scope에서 컨테이너 구체 구현 제거, 등록 역순 종료, 상태/풀/Addressable 책임 분리를 핵심 비교 대상으로 합니다. `GameStateContainer.cs`는 Holder/Handle 단계와 같은 최종 스냅샷에 포함된 **컨테이너 예시**이며, 모든 파일이 같은 시점에 처음 작성되었다는 의미가 아닙니다.
+
+> 개인정보 보호를 위해 공개 출처 표에서는 원래 프로젝트의 개인 이름 폴더를 생략했습니다. 위 경로는 해당 개인 구현 폴더 아래의 상대 경로이며 원본 코드 및 Blob SHA는 그대로입니다.
+
+> 개인정보 보호를 위해 공개 출처 표에서 개인 이름 폴더를 생략했습니다. 경로는 개인 구현 디렉터리 기준이며 원본 코드와 SHA는 변경하지 않았습니다.
