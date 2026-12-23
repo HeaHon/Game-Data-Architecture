@@ -2,11 +2,11 @@
 
 **분류:** On-The-Rock 실제 원본 C# 파일 · 특정 Git 스냅샷 · 정적 소스 검토 대상
 
-| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 원래 프로젝트 경로 |
+| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 개인 구현 디렉터리 기준 상대 경로 |
 | --- | --- | --- | --- |
-| [`StateHolder.cs`](original/StateHolder.cs) | `edb225cc6233` | `e47783d92d084c74316f5e6127faf71f5f19ba9e` | `Assets/01.Scripts/hansol/Data/Containers/State/StateHolder.cs` |
-| [`StateKey.cs`](original/StateKey.cs) | `edb225cc6233` | `6f15251644afc7b9348dc61030f4c0c2965a669e` | `Assets/01.Scripts/hansol/Data/Containers/State/StateKey.cs` |
-| [`LocalCardHandle.cs`](original/LocalCardHandle.cs) | `edb225cc6233` | `2ca237004cf8baacea2174ac362d96cf40fcd471` | `Assets/01.Scripts/hansol/Data/Containers/State/Handles/LocalCardHandle.cs` |
+| [`StateHolder.cs`](original/StateHolder.cs) | `edb225cc6233` | `e47783d92d084c74316f5e6127faf71f5f19ba9e` | `Data/Containers/State/StateHolder.cs` |
+| [`StateKey.cs`](original/StateKey.cs) | `edb225cc6233` | `6f15251644afc7b9348dc61030f4c0c2965a669e` | `Data/Containers/State/StateKey.cs` |
+| [`LocalCardHandle.cs`](original/LocalCardHandle.cs) | `edb225cc6233` | `2ca237004cf8baacea2174ac362d96cf40fcd471` | `Data/Containers/State/Handles/LocalCardHandle.cs` |
 
 ## 공개 형태 및 재현성
 
@@ -22,3 +22,5 @@
 `StateHolder` 교체는 기존 Handle이 새 원본을 읽도록 하는 안정적 간접 참조이고, 제거는 이전 Holder의 **영구 무효화**입니다. 변경 후에도 `LocalCardHandle`의 `CardObject` 등 외부 참조를 포함한 API가 있다면 전체 원본 비노출 설계가 이미 구현됐다고 주장하지 않습니다.
 
 [컨테이너와의 연결](../03-registered-container/SOURCE_NOTE.md)
+
+> 개인정보 보호를 위해 공개 출처 표에서 개인 이름 폴더를 생략했습니다. 경로는 개인 구현 디렉터리 기준이며 원본 코드와 SHA는 변경하지 않았습니다.
