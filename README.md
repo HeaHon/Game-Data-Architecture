@@ -22,6 +22,8 @@
 | [모듈형 프레임워크](docs/09-modular-framework.md) | DI/Data/Resource를 어떻게 독립 설계하는가? | **구현 전 설계** |
 | [종합 고찰](docs/10-conclusion.md) | 무엇을 얻었고 무엇이 남았는가? | 회고 |
 
+**웹으로 둘러보기:** [Game Data Architecture Portfolio](https://heahon.github.io/Game-Data-Architecture-Web/) — 개발 단계 비교, 설계 구조도, 원본 C# 및 연구 결과 시각화.
+
 전체 기술 문서 목차는 [docs/README.md](docs/README.md)에 있습니다.
 
 ## 실제 구현의 변천사별 출처 정리
@@ -32,7 +34,7 @@
 
 - [Samples](samples/README.md): 팀 소스코드를 복제하지 않은 **교육·설명용 독립 코드 예제**. 원 프로젝트의 원본 구현을 그대로 옮긴 것이 아니며, 별도 완성 게임도 아닙니다.
 - [SQLiteMemoryEngine — 연구 원본](https://github.com/HeaHon/SQLiteMemoryEngine): 데이터셋, 연구 A(Master), B(Runtime), C(Save/Recovery) 구현 및 실험 자료를 포함하는 별도 공개 저장소.
-- 웹 문서: 이 저장소의 Markdown을 기반으로 추후 구성할 예정이며, 현재 배포 주소는 확정되지 않았습니다.
+- [웹 기술 포트폴리오 — 실제 배포 사이트](https://heahon.github.io/Game-Data-Architecture-Web/): 설계 변천사 비교, 26개 C# 원본 탐색, 카드·전투 처리 흐름, SQLite 실험 지표를 브라우저에서 살펴볼 수 있습니다.
 
 ## 기술적 발전의 흐름
 
