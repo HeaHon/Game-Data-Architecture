@@ -20,8 +20,8 @@
 9. [DI · Data · Resource 모듈형 프레임워크](09-modular-framework.md)
 10. [종합 고찰](10-conclusion.md)
 
-## 실제 구현 원본 발췌 준비
-- [개발 단계별 코드·출처 정리](../source-excerpts/README.md) — 현재 공개 권한 및 의존성 검토 중, 원본 미게시
+## 실제 구현 원본 발췌
+- [On-The-Rock 개인 구현 원본 C# 26개 파일 및 단계별 출처](../source-excerpts/README.md) — 원본은 Git 스냅샷 단위로 게시되어 있으며 전체 Unity 게임 빌드 패키지는 아닙니다.
 
 ## 참고
 - [외부 참조와 증거 범위](references.md)
