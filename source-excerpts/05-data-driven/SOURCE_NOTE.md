@@ -2,14 +2,14 @@
 
 **분류:** On-The-Rock 실제 원본 C# 파일 · 특정 Git 스냅샷 · 정적 소스 검토 대상
 
-| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 원래 프로젝트 경로 |
+| 공개된 원본 파일 | 소스 커밋 접두 | 원본 Blob SHA-1 | 개인 구현 디렉터리 기준 상대 경로 |
 | --- | --- | --- | --- |
-| [`CardFactory.cs`](original/CardFactory.cs) | `edb225cc6233` | `030b6763ba7c0be3a67acc77e11c8eabc3403af3` | `Assets/01.Scripts/hansol/Card/CardFactory.cs` |
-| [`CardInstance.cs`](original/CardInstance.cs) | `edb225cc6233` | `eb7cc20f5d33b4259e89f8f903e61baaf6de7281` | `Assets/01.Scripts/hansol/Card/CardInstance.cs` |
-| [`CardEffectProcessor.cs`](original/CardEffectProcessor.cs) | `edb225cc6233` | `ddd001e802580688d751155709a9a97208c88fa3` | `Assets/01.Scripts/hansol/Card/CardEffect/CardEffectProcessor.cs` |
-| [`CardActionHandlerRegistry.cs`](original/CardActionHandlerRegistry.cs) | `edb225cc6233` | `e13cfd1b3df9d9395342757ed6515b0cd3856225` | `Assets/01.Scripts/hansol/Card/CardEffect/CardActionHandlerRegistry.cs` |
-| [`ICardActionHandler.cs`](original/ICardActionHandler.cs) | `edb225cc6233` | `c2dd19eeca4118641b8a72377c168d68868bdc83` | `Assets/01.Scripts/hansol/Card/CardEffect/ICardActionHandler.cs` |
-| [`DealDamageCardActionHandler.cs`](original/DealDamageCardActionHandler.cs) | `edb225cc6233` | `49138d80c964b50a8119d6b22b24d93a83a776b9` | `Assets/01.Scripts/hansol/Card/CardEffect/CardActions/DealDamageCardActionHandler.cs` |
+| [`CardFactory.cs`](original/CardFactory.cs) | `edb225cc6233` | `030b6763ba7c0be3a67acc77e11c8eabc3403af3` | `Card/CardFactory.cs` |
+| [`CardInstance.cs`](original/CardInstance.cs) | `edb225cc6233` | `eb7cc20f5d33b4259e89f8f903e61baaf6de7281` | `Card/CardInstance.cs` |
+| [`CardEffectProcessor.cs`](original/CardEffectProcessor.cs) | `edb225cc6233` | `ddd001e802580688d751155709a9a97208c88fa3` | `Card/CardEffect/CardEffectProcessor.cs` |
+| [`CardActionHandlerRegistry.cs`](original/CardActionHandlerRegistry.cs) | `edb225cc6233` | `e13cfd1b3df9d9395342757ed6515b0cd3856225` | `Card/CardEffect/CardActionHandlerRegistry.cs` |
+| [`ICardActionHandler.cs`](original/ICardActionHandler.cs) | `edb225cc6233` | `c2dd19eeca4118641b8a72377c168d68868bdc83` | `Card/CardEffect/ICardActionHandler.cs` |
+| [`DealDamageCardActionHandler.cs`](original/DealDamageCardActionHandler.cs) | `edb225cc6233` | `49138d80c964b50a8119d6b22b24d93a83a776b9` | `Card/CardEffect/CardActions/DealDamageCardActionHandler.cs` |
 
 ## 공개 형태 및 재현성
 
@@ -23,3 +23,5 @@
 ## 이 단계에서 확인할 것
 
 `CardFactory`에서의 템플릿/인스턴스 생성과 변수 해결, `CardEffectProcessor`의 Trigger 해석, Registry의 Handler 등록을 순서대로 읽습니다. 일부 내부 함수가 같은 파일에 포함되어 있어 **존재하지 않는 독립 `VariableResolver.cs`를 만들지 않았습니다.** 실제 게임 JSON은 제외하고 [중립 예제](../../samples/cards/demo-card.json)를 사용합니다.
+
+> 개인정보 보호를 위해 공개 출처 표에서 개인 이름 폴더를 생략했습니다. 경로는 개인 구현 디렉터리 기준이며 원본 코드와 SHA는 변경하지 않았습니다.
