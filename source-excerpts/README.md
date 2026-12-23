@@ -1,38 +1,29 @@
-# 공개용 원본 코드 구성 · Architecture Evolution
+# Original C# source excerpts — On-The-Rock
 
-이 디렉터리는 **개인 구현 코드의 원본 발췌를 기술적 변천사 순서로 배치하기 위한 목록**입니다.
+이 디렉터리에는 On-The-Rock의 **사용자가 직접 구현하고 포트폴리오 공개 허락을 받은 시스템 원본 코드 26개 파일**을, 주요 설계 단계의 Git 스냅샷으로 나누어 보관합니다. SchoolEscape 원본 코드는 이곳에 없습니다.
 
-현재는 원본 팀 프로젝트의 소스코드 파일을 이 공개 저장소로 복제하지 않았습니다. `samples/`의 신규 예제와 구별하기 위해 원본이 실제로 올라올 때만 이 디렉터리의 단계별 하위 폴더에 넣습니다. GitHub의 Draft PR/브랜치도 공개 접근 가능하므로, 공개 권한이 확정되기 전에는 원본을 여기에 커밋하지 않습니다.
+**읽는 방법:** 각 단계 `README.md`는 배경 설명, `SOURCE_NOTE.md`는 공개 파일 링크와 **원본 커밋·Blob SHA**, `original/`은 해당 Git 시점의 C# 코드입니다.
 
-## 흐름
+| 단계 | 기술적 관점 | 원본 파일 | 주요 Git 시점 |
+| --- | --- | ---: | --- |
+| [01 초기 관리자](01-initial-manager/README.md) | 가장 이른 확인 가능한 On-The-Rock의 GameDatabaseManager / DataScope | 2 | 2026-09, `35300b906fda` |
+| [02 DataScope](02-data-scope/README.md) | 계층형 Scope와 구체 리소스 수명 관리 | 1 | 2026-10, `d2b18796fa86` |
+| [03 등록형 Container](03-registered-container/README.md) | 컨테이너 등록·소유권·해제 순서 | 6 | 2026-12, `edb225cc6233` |
+| [04 Holder/Handle](04-holder-handle/README.md) | Stable Indirection 및 무효화 | 3 | 2026-12, `edb225cc6233` |
+| [05 Data-Driven](05-data-driven/README.md) | CardFactory, 인스턴스/변수, Action Processor | 6 | 2026-12, `edb225cc6233` |
+| [06 Combat](06-combat/README.md) | CombatPipeline, Effect/Modifier, DataPipeline | 8 | 2026-12, `edb225cc6233` |
 
-| 단계 | 주제 | 개인 구현의 관찰 지점 | 실 코드 공개 상태 |
-| --- | --- | --- | --- |
-| [01](01-initial-manager/README.md) | 초기 관리자 (SchoolEscape) | Static / Runtime / Flags 분리, Resources 적재, 원본 상태 전달 | 검토 대기 |
-| [02](02-data-scope/README.md) | DataScope | 계층형 Scope·수명·부모 탐색·종료 | 검토 대기 |
-| [03](03-registered-container/README.md) | Container | 책임 분리, 등록, 소유권, 역순 종료, 정적 캐시 제거 | 검토 대기 |
-| [04](04-holder-handle/README.md) | Holder/Handle | 참조 교체·무효화·재등록, 게임 전용 접근 캡슐 | 검토 대기 |
-| [05](05-data-driven/README.md) | 카드 데이터 주도화 | Template/Instance, 변수/등급, 트리거와 액션 Handler | 검토 대기 |
-| [06](06-combat/README.md) | 전투 파이프라인 | Effect Context, FIFO Queue, modifier 실행 순서 | 검토 대기 |
+## 원본과 예제의 차이
 
-연구의 측정 코드는 이곳에 복제하지 않고 [SQLiteMemoryEngine 원본](https://github.com/HeaHon/SQLiteMemoryEngine)을 참조합니다. DI·Data·Resource 후속 프레임워크는 **미구현 설계**이므로 실제 완성 소스코드처럼 배치하지 않습니다.
+- **`source-excerpts/*/original/`:** 원본 게임에서 가져온 C# 파일. 원본 컴포넌트 구조를 확인할 수 있지만 프로젝트 전체 의존성은 없습니다. 파일 그대로 별도 Unity 프로젝트에서 빌드 가능한 패키지로 제공하는 것이 아닙니다.
+- **[`samples/`](../samples/README.md):** 실제 게임 코드가 아닌 별도 작성한 교육·설명용 예제. 카드 JSON도 가상 내용만 사용합니다.
+- **SQLite 연구:** 실제 연구 코드는 [SQLiteMemoryEngine](https://github.com/HeaHon/SQLiteMemoryEngine)에 있고 이곳에 중복하지 않습니다.
+- **DI/Data/Resource:** [후속 아키텍처 설계](../docs/09-modular-framework.md)로서, 원본 게임에 해당 프레임워크를 구현했다고 주장하지 않습니다.
 
-## 공개될 파일의 표기 규칙
+## 검증과 권리
 
-각 코드 파일에는 별도 `SOURCE_NOTE.md`를 둬 다음을 기록합니다.
+각 파일의 출처는 [기계 판독 가능한 원본 파일 목록](SOURCE_MANIFEST.json)과 단계별 `SOURCE_NOTE.md`에서 추적할 수 있습니다. 컴파일 또는 Unity 재실행은 별도 검증이 필요합니다. 원본 코드에는 Unity, UniTask, Addressables, Newtonsoft.Json 등 외부 패키지 및 게임 내 미포함 타입의 호출이 남아 있습니다.
 
-- **출처:** 프로젝트, 원래 상대 경로, 확인한 브랜치/커밋 또는 Blob SHA
-- **수정 유형:** 원문 보존 / 의존성 절단·편집 / 재작성
-- **개인 구현 범위:** 작성한 기능과 다른 구성원·서드파티 의존성
-- **빌드 상태:** 전체 게임 의존 코드 조각 / 독립 빌드 샘플 / 실행 검증 여부
-- **공개 권한:** 허가 주체와 범위(팀 프로젝트·저작권·기밀·에셋 재배포)
-- **익명화:** 주석, 이름/이메일, 경로, 에셋, 키, 로그, namespace 변경 목록
+이 파일은 포트폴리오 공개 목적의 **원본 게임 발췌**입니다. 저장소의 일반 MIT 고지와 원본 팀 코드 재사용 허락을 동일시하지 마세요. [원본 코드 별도 권리 고지](SOURCE_LICENSE.md).
 
-이력을 증명할 때는 커밋 날짜·내용을 설명 문서에 정리하되, **팀 저장소의 Git history를 복사하지 않습니다.**
-
-## 원본 발췌와 새로운 예제의 차이
-
-- `source-excerpts/` (이 디렉터리): 기존 게임 프로젝트에 실제 존재하는 파일의 **출처 확인된 발췌**, 권한 검토 후만 게시
-- `samples/`: 포트폴리오 설명을 위해 따로 작성한 **독립 예제**. 실제 게임 원본이 아님
-
-코드가 없는 현재에도 단계별 문서가 기술 변화와 확인할 소스를 설명합니다.
+기존 `source-excerpts/01~06`의 설명 문서는 발췌 전 공개 후보를 정리한 기록이므로, 실제 게시된 파일 및 정확한 출처는 각 단계의 `SOURCE_NOTE.md`를 기준으로 해석해 주세요.
