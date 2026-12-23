@@ -20,6 +20,9 @@
 9. [DI · Data · Resource 모듈형 프레임워크](09-modular-framework.md)
 10. [종합 고찰](10-conclusion.md)
 
+## 실제 구현 원본 발췌 준비
+- [개발 단계별 코드·출처 정리](../source-excerpts/README.md) — 현재 공개 권한 및 의존성 검토 중, 원본 미게시
+
 ## 참고
 - [외부 참조와 증거 범위](references.md)
 - [공개 검수 체크리스트](publishing-checklist.md)
