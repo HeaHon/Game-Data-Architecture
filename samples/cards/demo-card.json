@@ -1,0 +1,27 @@
+{
+  "id": "DEMO_001",
+  "name": "Example Strike",
+  "description": "Deal {damage} damage to the target.",
+  "cost": 1,
+  "cardType": "ATTACK",
+  "variable_definitions": {
+    "damage": {
+      "type": "int",
+      "grade_1": 5,
+      "grade_2": 10,
+      "grade_3": 15
+    }
+  },
+  "triggers": [
+    {
+      "event": "ON_PLAY",
+      "actions": [
+        {
+          "type": "DEAL_DAMAGE",
+          "target": "TARGET",
+          "amount": "damage"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Local builds, generated output and personal material
+**/bin/
+**/obj/
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+.env
+.env.*
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+dist/
+_site/
+*.log
+Internal/
+_private/
+*_PRIVATE.*
+*.pfx
+*.key
